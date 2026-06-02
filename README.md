@@ -64,6 +64,6 @@ Recipe discovery app consuming TheMealDB public API with search by name, categor
 
 ---
 
-## Language
+## Languages
 
 *Arabic (native) · English (fluent)*
